@@ -1,6 +1,6 @@
 # Playwright + TypeScript Test Automation Framework
 
-[![Playwright Tests](https://github.com/YOUR_USERNAME/playwright-ts-framework-demo/actions/workflows/playwright.yml/badge.svg)](https://github.com/YOUR_USERNAME/playwright-ts-framework-demo/actions/workflows/playwright.yml)
+[![Playwright Tests](https://github.com/santiagoaem20-hash/playwright-ts-framework-demo/actions/workflows/playwright.yml/badge.svg)](https://github.com/santiagoaem20-hash/playwright-ts-framework-demo/actions/workflows/playwright.yml)
 
 End-to-end test automation framework built with **Playwright** and **TypeScript**, using the **Page Object Model** and running in a **GitHub Actions** CI pipeline.
 
